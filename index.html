@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Goulé David — Portfolio</title>
+  <meta name="description" content="Portfolio de Goulé David. Découvrez mes projets et réalisations." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="hero">
+    <div class="orb orb-1" aria-hidden="true"></div>
+    <div class="orb orb-2" aria-hidden="true"></div>
+
+    <section class="hero-content">
+      <p class="badge">Portfolio · 2026</p>
+      <h1 class="title">Goulé David</h1>
+      <p class="subtitle">
+        Designer &amp; développeur. Je conçois des expériences numériques élégantes,
+        précises et mémorables.
+      </p>
+      <div class="cta-wrap">
+        <a href="#projets" class="cta" id="projectsBtn">
+          Voir mes projets
+          <span class="arrow" aria-hidden="true">→</span>
+        </a>
+      </div>
+    </section>
+
+    <aside id="accessibility-menu" class="acc-menu" aria-label="Personnalisation">
+      <p>Personnalisation</p>
+
+      <div class="acc-section">
+        <span>Police</span>
+        <button onclick="changeFont('Arial')">Sans</button>
+        <button onclick="changeFont('OpenDyslexic')">Dys</button>
+      </div>
+
+      <div class="acc-section">
+        <span>Espace</span>
+        <button onclick="changeSpacing('normal')">T1</button>
+        <button onclick="changeSpacing('wide')">T2</button>
+      </div>
+
+      <button class="reset-btn" onclick="resetStyles()">Réinitialiser</button>
+    </aside>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
